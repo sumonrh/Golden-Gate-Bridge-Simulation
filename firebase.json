@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "golden-gate-bridge-simulation",
     "public": ".",
     "ignore": [
       "firebase.json",
